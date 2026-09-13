@@ -2,7 +2,7 @@
 
 # João Manoel
 
-### Backend Developer
+### FullStack Dev
 
 <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExbWUwYXllZXQ4Nnd4Mmh0bjI1MHZlbXU2enN0NzZwdmphbGdjejBrdiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/CpcpDSci3ljCU/giphy.gif" width="35%" />
 
@@ -20,20 +20,17 @@
 public class JoaoManoel {
 
     String location = "Brazil";
-    String role = "Backend Developer";
+    String role = "FullStack Developer";
 
     String[] stack = {
         "Java",
-        "Spring Boot",
-        "PostgreSQL",
-        "Python",
-        "JavaScript",
         "React",
-        "Deno"
+        "Spring Boot",
+        "PostgreSQL"
     };
 
     String currentGoal =
-        "Become a Software Architect and build great products.";
+        "Become a Software Architect and build scalable solutions.";
 }
 ```
 
