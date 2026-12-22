@@ -49,9 +49,9 @@ public class JoaoManoel {
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=035joaoneto&show_icons=true&theme=github_dark&hide_border=true"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=joaomanoelneto&show_icons=true&theme=github_dark&hide_border=true"/>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=035joaoneto&layout=compact&theme=github_dark&hide_border=true"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaomanoelneto&layout=compact&theme=github_dark&hide_border=true"/>
 
 </div>
 
@@ -61,7 +61,7 @@ public class JoaoManoel {
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=035joaoneto&theme=github_dark"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=joaomanoelneto&theme=github_dark"/>
 
 </div>
 
@@ -82,7 +82,7 @@ public class JoaoManoel {
 
 <div align="center">
 
-<a href="https://github.com/035joaoneto">
+<a href="https://github.com/joaomanoelneto">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
